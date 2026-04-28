@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Redirect</title>
+  <script>
+    const hostMap = {
+      "git.msksbr515.github.io": "git.msksbr.com",
+      "blog.msksbr515.github.io": "blog.msksbr.com",
+      "msksbr515.github.io": "msksbr.com"
+    };
+
+    const newHost = hostMap[location.host] || "msksbr.com";
+    const newUrl = location.protocol + "//" + newHost + location.pathname + location.search + location.hash;
+
+    window.location.replace(newUrl);
+  </script>
+</head>
+<body>
+Redirecting...
+</body>
+</html>
