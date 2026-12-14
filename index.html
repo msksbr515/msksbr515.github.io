@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
+
 <head>
   <meta charset="utf-8">
-  <title>Redirect</title>
+  <title>Redirecting to msksbr.com</title>
+  <link rel="canonical" href="https://msksbr.com/">
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://msksbr.com/">
+  </noscript>
   <script>
-    const hostMap = {
-      "git.msksbr515.github.io": "git.msksbr.com",
-      "blog.msksbr515.github.io": "blog.msksbr.com",
-      "msksbr515.github.io": "msksbr.com"
-    };
-
-    const newHost = hostMap[location.host] || "msksbr.com";
-    const newUrl = location.protocol + "//" + newHost + location.pathname + location.search + location.hash;
-
-    window.location.replace(newUrl);
+    const target = "https://msksbr.com" + location.pathname + location.search + location.hash;
+    window.location.replace(target);
   </script>
 </head>
+
 <body>
-Redirecting...
+  <p>Redirecting to <a href="https://msksbr.com/">https://msksbr.com/</a>...</p>
 </body>
+
 </html>
